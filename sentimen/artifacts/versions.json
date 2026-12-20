@@ -1,0 +1,13 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "imbalanced-learn": "0.14.2",
+  "torch": "2.14.1",
+  "emoji": "2.16.0",
+  "joblib": "1.6.0",
+  "trained_at": "2026-12-11T15:01:04",
+  "data_namespace": "3b755d63",
+  "run_mode": "full"
+}

@@ -1,0 +1,25 @@
+{
+    "project": "Forecasting Omzet Pizza Fuzta",
+    "model_type": "BiLSTM",
+    "target": "Omzet Harian",
+    "models": {
+        "Pizza Fuzta Medokan": {
+            "model_file": "bilstm_pizza_fuzta_medokan.keras",
+            "scaler_file": "scaler_pizza_fuzta_medokan.pkl",
+            "model_type": "BiLSTM",
+            "window": 7,
+            "mae_juta_per_hari": 0.16,
+            "rmse_juta_per_hari": 0.19,
+            "wape_percent": 27.41
+        },
+        "Pizza Fuzta Karah": {
+            "model_file": "bilstm_pizza_fuzta_karah.keras",
+            "scaler_file": "scaler_pizza_fuzta_karah.pkl",
+            "model_type": "BiLSTM",
+            "window": 28,
+            "mae_juta_per_hari": 0.26,
+            "rmse_juta_per_hari": 0.35,
+            "wape_percent": 33.87
+        }
+    }
+}

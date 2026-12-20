@@ -1,0 +1,35 @@
+
+# ==========================================
+# MODEL DEPENDENCIES
+# Versi mengikuti lingkungan training
+# ==========================================
+
+numpy==2.4.6
+scikit-learn==1.6.1
+joblib==1.6.0
+emoji==2.16.0
+imbalanced-learn==0.14.2
+
+# PyTorch - BiLSTM
+torch==2.14.1
+
+# ==========================================
+# DATABASE
+# ==========================================
+
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+
+# ==========================================
+# DATA PROCESSING
+# ==========================================
+
+pandas
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
+
+ipykernel
+jupyter

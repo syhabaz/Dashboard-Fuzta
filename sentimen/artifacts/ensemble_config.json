@@ -1,0 +1,75 @@
+{
+  "model_version": "20261211-67fd3f",
+  "method": "soft",
+  "members": [
+    "bilstm",
+    "logreg",
+    "linear_svm"
+  ],
+  "weights": null,
+  "tie_break_order": [
+    "bilstm",
+    "logreg",
+    "linear_svm"
+  ],
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "selected_by": "validation Macro-F1 (aturan kesederhanaan DELTA=0.005)",
+  "candidate_name": "Soft [BiLSTM + Logistic Regression + Linear SVM]",
+  "frozen_at": "2026-12-11T15:03:39",
+  "metrics": {
+    "validation": {
+      "accuracy": 0.9104,
+      "macro_f1": 0.8799,
+      "weighted_f1": 0.9099,
+      "macro_precision": 0.8889,
+      "macro_recall": 0.8729,
+      "precision_Negative": 0.8405,
+      "recall_Negative": 0.8783,
+      "f1_Negative": 0.859,
+      "precision_Neutral": 0.8785,
+      "recall_Neutral": 0.7833,
+      "f1_Neutral": 0.8282,
+      "precision_Positive": 0.9478,
+      "recall_Positive": 0.9572,
+      "f1_Positive": 0.9525
+    },
+    "test": {
+      "accuracy": 0.8962,
+      "macro_f1": 0.8593,
+      "weighted_f1": 0.8958,
+      "macro_precision": 0.8649,
+      "macro_recall": 0.8551,
+      "precision_Negative": 0.8228,
+      "recall_Negative": 0.8644,
+      "f1_Negative": 0.8431,
+      "precision_Neutral": 0.8295,
+      "recall_Neutral": 0.7563,
+      "f1_Neutral": 0.7912,
+      "precision_Positive": 0.9425,
+      "recall_Positive": 0.9445,
+      "f1_Positive": 0.9435
+    },
+    "external_pizza_fuzta": {
+      "accuracy": 0.8867,
+      "macro_f1": 0.7997,
+      "weighted_f1": 0.8885,
+      "macro_precision": 0.7797,
+      "macro_recall": 0.8429,
+      "precision_Negative": 0.6296,
+      "recall_Negative": 0.9444,
+      "f1_Negative": 0.7556,
+      "precision_Neutral": 0.75,
+      "recall_Neutral": 0.6562,
+      "f1_Neutral": 0.7,
+      "precision_Positive": 0.9595,
+      "recall_Positive": 0.9281,
+      "f1_Positive": 0.9435
+    },
+    "latency_ms_per_review_batch_cpu": 1.844
+  },
+  "needs_torch": true
+}

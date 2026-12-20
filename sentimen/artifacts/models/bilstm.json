@@ -1,0 +1,12 @@
+{
+  "arch": "bilstm",
+  "arch_version": 1,
+  "params": {
+    "vocab_size": 10289,
+    "emb_dim": 128,
+    "hidden": 256,
+    "layers": 1,
+    "dropout": 0.4
+  },
+  "max_len": 128
+}

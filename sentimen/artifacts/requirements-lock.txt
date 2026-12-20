@@ -1,0 +1,8 @@
+# Dibuat otomatis oleh AS2 (2026-12-11 15:04) untuk model_version 20261211-67fd3f
+# Python saat training: 3.13.18
+numpy==2.4.6
+scikit-learn==1.6.1
+joblib==1.6.0
+emoji==2.16.0
+imbalanced-learn==0.14.2   # pipeline model terpilih memuat sampler imblearn
+torch==2.14.1   # ensemble memuat BiLSTM/TextCNN (versi CPU cukup)

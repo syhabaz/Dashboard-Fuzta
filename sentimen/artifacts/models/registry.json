@@ -1,0 +1,52 @@
+{
+  "bilstm": {
+    "type": "torch",
+    "weights": "models/bilstm.pt",
+    "config": "models/bilstm.json",
+    "vocab": "models/vocab.json",
+    "display_name": "BiLSTM",
+    "strategy": "weighted_random_sampler",
+    "hp": {
+      "emb_dim": 128,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch_size": 64,
+      "epochs": 12,
+      "max_len": 128,
+      "patience": 2,
+      "hidden": 256,
+      "layers": 1
+    },
+    "val_macro_f1": 0.8694,
+    "val_accuracy": 0.8999,
+    "size_mb": 8.62
+  },
+  "logreg": {
+    "type": "sklearn",
+    "file": "models/logreg.joblib",
+    "display_name": "Logistic Regression",
+    "strategy": "random_oversampling",
+    "hp": {
+      "C": 5.0,
+      "tfidf": "word_char",
+      "max_iter": 2000
+    },
+    "val_macro_f1": 0.8614,
+    "val_accuracy": 0.898,
+    "size_mb": 2.95
+  },
+  "linear_svm": {
+    "type": "sklearn",
+    "file": "models/linear_svm.joblib",
+    "display_name": "Linear SVM",
+    "strategy": "smote",
+    "hp": {
+      "C": 1.0,
+      "tfidf": "word",
+      "max_iter": 5000
+    },
+    "val_macro_f1": 0.8567,
+    "val_accuracy": 0.896,
+    "size_mb": 2.29
+  }
+}

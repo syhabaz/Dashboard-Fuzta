@@ -1,0 +1,36 @@
+
+{
+    "dashboard": {
+        "url": "[link]"
+    },
+    "google_maps": {
+        "karah": "[link]",
+        "medokan": "[link]"
+    },
+    "food_delivery": {
+        "karah": {
+            "gofood": "[link]",
+            "shopeefood": "[link]",
+            "grabfood": "[link]"
+        },
+        "medokan": {
+            "gofood": "[link]",
+            "shopeefood": "[link]",
+            "grabfood": "[link]"
+        }
+    },
+    "customer_review": {
+        "url": "[link]"
+    },
+    "outlet_information": {
+        "karah": {
+            "opening_hours": "[jam operasional]"
+        },
+        "medokan": {
+            "opening_hours": "[jam operasional]"
+        }
+    },
+    "website": {
+        "menu": "[link]"
+    }
+}

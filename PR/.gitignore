@@ -1,0 +1,42 @@
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Database session
+*.session.sql
+
+# Sensitive and raw business data
+data/raw/
+data/processed/
+
+# Generated data and model artifacts
+data/features/
+data/outputs/
