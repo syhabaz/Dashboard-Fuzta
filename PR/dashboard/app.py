@@ -16,7 +16,11 @@ import subprocess
 import time
 from dotenv import load_dotenv
 
+PR_DIR = Path(__file__).resolve().parents[1]
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PR_DIR) not in sys.path:
+    sys.path.insert(0, str(PR_DIR))
+
 load_dotenv(PROJECT_ROOT / ".env")
 
 from config.database import engine
